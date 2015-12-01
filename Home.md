@@ -3,11 +3,11 @@ Welcome to the manners wiki!
 
 ## Cutting Release Versions
 
-OSX: Simply run stack build. The resulting executable is quite large. To reduce the size, two commands should be run:
+OSX: Simply run stack build. Then to reduce the size, copy the executables from the `.stack-work` folder and run the following operations on them.
 
-    $ strip -SXx manners
-    $ gzexe manners
+    $ tar -cf manners-0.2.0.0-x86_64-linux.tar manners-0.2.0.0-x86_64-linux
+    $ gzip manners-0.2.0.0-x86_64-linux.tar 
 
-The resulting binary should be much smaller.
+The resulting binary should be much smaller. Simply upload the originals and `.tar.gz` files now.
 
 *To build the linux executable on OSX via docker, check the branch `linuxbuild`*
