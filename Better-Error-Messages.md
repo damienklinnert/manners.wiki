@@ -34,8 +34,12 @@ Client libraries will always talk to the HTTP API. This api should always return
 ### When the tool gets into an invalid state
 
 - be able to print a log of transactions that produced this state (to allow reproducing it)
+- the "invalid state" plus transactions that got it their could either go into a log file or also be exposed via JSON api.
 
 ### when requests / responses don't match the expectations
 
 - provide a detailed diff view
 - list all errors that we find at once, but stop traversing when the first error occurs
+- also return with a 500 error json response, and include a structured description of what went wrong.
+
+Exposing errors via the http response allows client libraries to directly render the error messages in their preferred format and allow users not to care about the output of the manners utility to much.
