@@ -1,13 +1,17 @@
-### Better output in case of matcher failure
+## Current
 
-### Node Consumer and provider library 
+- Better error messages (matcher failure, invalid requests)
 
-### Provider State setup/teardown for client libraries
+## Short Term
 
-### Lambda Matchers
+- support provider state in fake-consumer
+- full node.js client
 
+## Mid Term
 
-### Maybe
+- use lambda matchers 
+- support for more language
+- allow variables in provider state
+- separate mock service via different ports instead of headers
 
-- More custom client libraries
-- Separate FakeProvider routes from 
+## Long Term
