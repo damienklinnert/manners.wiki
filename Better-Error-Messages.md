@@ -41,5 +41,6 @@ Client libraries will always talk to the HTTP API. This api should always return
 - provide a detailed diff view
 - list all errors that we find at once, but stop traversing when the first error occurs
 - also return with a 500 error json response, and include a structured description of what went wrong.
+- each of those errors can actually contain a `url` field which links to a service that generated a nice html description of the error with more help (like angular does)
 
 Exposing errors via the http response allows client libraries to directly render the error messages in their preferred format and allow users not to care about the output of the manners utility to much.
