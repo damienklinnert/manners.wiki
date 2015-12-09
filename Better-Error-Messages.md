@@ -8,10 +8,34 @@ When using manners, errors can occur in many places:
 - when requests / responses don't match the expectations
 - when a contract can't be parsed
 
-
 In all those cases ...
 
 - we should be as verbose as possible.
 - The error message should appear as close to the user as possible
 - We should always provide a suggestion for a solution (be friendly)
 - If we can't provide a solution, it should be easy for users to report a defect to the open source project
+
+
+## Error Reporting
+
+### When the cli-tool is used incorrectly
+
+We should always:
+- say what exactly went wrong (e.g. missing argument)
+- be able to print meaningful help for each feature in particular
+- Mention a FAQ / "How to get help" guide the user can go to
+
+###  When a client library sends garbage
+
+Client libraries will always talk to the HTTP API. This api should always return with a `500` and a json response that mentions what went wrong (e.g. an important field was missing or not expected, the content could not be parsed, etc.) 
+
+`{ error: {} }` (see json web api spec for details)
+
+### When the tool gets into an invalid state
+
+- be able to print a log of transactions that produced this state (to allow reproducing it)
+
+### when requests / responses don't match the expectations
+
+- provide a detailed diff view
+- list all errors that we find at once, but stop traversing when the first error occurs
