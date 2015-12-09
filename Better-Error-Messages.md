@@ -14,3 +14,4 @@ In all those cases ...
 - we should be as verbose as possible.
 - The error message should appear as close to the user as possible
 - We should always provide a suggestion for a solution (be friendly)
+- If we can't provide a solution, it should be easy for users to report a defect to the open source project
