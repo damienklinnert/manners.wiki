@@ -1,6 +1,6 @@
 ## Current
 
-- Better error messages
+- [Better Error Messages](https://github.com/mannersio/manners/wiki/Better-Error-Messages)
 
 ## Short Term
 
