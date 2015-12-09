@@ -6,6 +6,8 @@
 
 - support provider state in fake-consumer
 - full node.js client
+- create releases via travis
+- use hlint
 
 ## Mid Term
 
@@ -15,3 +17,5 @@
 - separate mock service via different ports instead of headers
 
 ## Long Term
+
+- generate changelog automatically
