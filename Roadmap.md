@@ -1,21 +1,21 @@
 ## Current
 
-- [Better Error Messages](https://github.com/mannersio/manners/wiki/Better-Error-Messages)
+- [Feature: Better Error Messages](https://github.com/mannersio/manners/wiki/Better-Error-Messages)
 
 ## Short Term
 
-- support provider state in fake-consumer
-- full node.js client
-- create releases via travis
-- use hlint
+- Feature: support provider state in fake-consumer
+- Feature: full node.js client
+- Chore: create releases via travis
+- Chore: use hlint
 
 ## Mid Term
 
-- use lambda matchers 
-- support for more language
-- allow variables in provider state
-- separate mock service via different ports instead of headers
+- Feature: use lambda matchers 
+- Feature: implement more client libraries
+- Feature: allow variables in provider state
+- Feature: separate mock service via different ports instead of headers
 
 ## Long Term
 
-- generate changelog automatically
+- Chore: generate changelog automatically
