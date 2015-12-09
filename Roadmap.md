@@ -1,6 +1,6 @@
 ## Current
 
-- Better error messages (matcher failure, invalid requests)
+- Better error messages
 
 ## Short Term
 
