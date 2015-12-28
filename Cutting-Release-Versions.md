@@ -6,3 +6,10 @@ OSX: Simply run stack build. Then to reduce the size, copy the executables from 
 The resulting binary should be much smaller. Simply upload the originals and `.tar.gz` files now.
 
 *To build the linux executable on OSX via docker, check the branch `linuxbuild`*
+
+## Checklist
+
+[] updated manners.cabal version
+[] updated version in manners executable
+[] updated changeling
+[] git tagged the version
