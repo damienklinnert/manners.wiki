@@ -9,7 +9,7 @@ The resulting binary should be much smaller. Simply upload the originals and `.t
 
 ## Checklist
 
-- [ ] updated manners.cabal version
-- [ ] updated version in manners executable
-- [ ] updated changeling
-- [ ] git tagged the version
+- [ ] update manners.cabal version
+- [ ] update version in manners executable
+- [ ] update changelog
+- [ ] git tag with the version
