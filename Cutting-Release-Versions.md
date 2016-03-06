@@ -5,7 +5,7 @@ OSX: Simply run stack build. Then to reduce the size, copy the executables from 
 
 The resulting binary should be much smaller. Simply upload the originals and `.tar.gz` files now.
 
-*To build the linux executable on OSX via docker, check the branch `linuxbuild`*
+*To build the linux executable on OSX via docker, check the branch [linuxbuild](https://github.com/mannersio/manners/tree/linuxbuild)*
 
 ## Checklist
 
